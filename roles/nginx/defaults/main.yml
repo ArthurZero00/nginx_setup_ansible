@@ -1,0 +1,6 @@
+site_name: example.com
+site_aliases: www.example.com
+site_root: /var/www/example.com/html
+enable_ssl: false
+ssl_cert: /etc/nginx/ssl/example.crt
+ssl_key: /etc/nginx/ssl/example.key

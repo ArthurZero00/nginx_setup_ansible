@@ -1,0 +1,17 @@
+server {
+    listen 80;
+    server_name {{ site_name }} {{ site_aliases|default('') }};
+
+    root {{ site_root }};
+    index index.html index.htm;
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+
+    {% if enable_ssl %}
+    listen 443 ssl;
+    ssl_certificate {{ ssl_cert }};
+    ssl_certificate_key {{ ssl_key }};
+    {% endif %}
+}

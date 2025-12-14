@@ -1,0 +1,6 @@
+site_name: mysite
+site_aliases: www.mysite
+site_root: /var/www/html
+enable_ssl: true
+ssl_cert: /etc/nginx/ssl/nginx.crt
+ssl_key: /etc/nginx/ssl/nginx.key
